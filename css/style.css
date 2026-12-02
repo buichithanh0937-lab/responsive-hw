@@ -30,15 +30,11 @@ div img {
     display: block;
     margin: auto;
 }
-
-/* Mobile view: 1 div per row */
 div {
     display: block;
     margin: 5px;
     padding: 2px;
 }
-
-/* Tablet view */
 @media (min-width: 772px) {
     div {
         width: 45vw;
@@ -49,8 +45,6 @@ div {
         max-height: 30vh;
     }
 }
-
-/* Large screen view */
 @media (min-width: 998px) {
     div {
         width: 30vw;
